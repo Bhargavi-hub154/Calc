@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calc</title>
+    <link type="text/css" rel="stylesheet" href="./calc-1.css"></link>
+</head>
+<body>
+    <div class="header">
+      <h1>Basic Calculator</h1>
+    </div>
+    <div class="section">
+<input type="number"placeholder="enter a number" id="num1">
+<select id="operator">
+    <option value="+">+</option>
+      <option value="-">-</option>
+        <option value="*">*</option>
+          <option value="/">/</option>
+</select>
+<input type="number"placeholder="enter a number" id="num2">
+<button onclick="calculate()">Result</button>
+<h3 id="result"></h3>
+
+    </div>
+  <div class = "footer" style="background-color: rgba(189, 37, 37, 0.667)">
+                    &copy; - Calculator by bhargavi
+          </div>
+    <script src="./calc.js"></script>
+</body>
+</html>
